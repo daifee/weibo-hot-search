@@ -1,9 +1,9 @@
 <h1>
-微博热搜-日榜（2026/12/01）
+微博热搜-日榜（2026/12/02）
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/01 05:04:59 ~ 2026/12/01 20:04:48
+本榜单时间：2026/12/02 16:39:42 ~ 2026/12/02 16:39:42
 </p>
 </blockquote>
 <p>
@@ -21,14 +21,8 @@
 <ol>
 
 <li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E5%BD%A2%E6%88%90%E5%85%A8%E7%A4%BE%E4%BC%9A%E5%B0%8A%E6%B3%95%E5%AD%A6%E6%B3%95%E5%AE%88%E6%B3%95%E7%94%A8%E6%B3%95%E8%89%AF%E5%A5%BD%E6%B0%9B%E5%9B%B4%23%23" target="weibo">
-#形成全社会尊法学法守法用法良好氛围#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%9C%A8%E4%BA%AC%E5%90%8C%E9%87%91%E6%AD%A3%E6%81%A9%E4%BC%9A%E8%B0%88%23%23" target="weibo">
-#习近平在京同金正恩会谈#
+<a href="https://s.weibo.com/weibo?q=%23%23%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%85%B3%E9%94%AE%E8%A6%81%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%23%23" target="weibo">
+#读懂中国关键要读懂中国共产党#
 </a>
 </li>
 
