@@ -3,7 +3,7 @@
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/11/29 02:13:11 ~ 2026/12/02 19:05:27
+本榜单时间：2026/11/29 02:13:11 ~ 2026/12/03 19:10:23
 </p>
 </blockquote>
 <p>
@@ -65,6 +65,12 @@
 <li>
 <a href="https://s.weibo.com/weibo?q=%23%23%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%85%B3%E9%94%AE%E8%A6%81%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%23%23" target="weibo">
 #读懂中国关键要读懂中国共产党#
+</a>
+</li>
+
+<li>
+<a href="https://s.weibo.com/weibo?q=%23%23%E5%A4%96%E4%BA%A4%E8%88%9E%E5%8F%B0%E4%B8%8A%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%91%B3%E9%81%93%23%23" target="weibo">
+#外交舞台上的中国味道#
 </a>
 </li>
 
