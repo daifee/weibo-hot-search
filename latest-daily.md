@@ -1,9 +1,9 @@
 <h1>
-微博热搜-日榜（2026/12/04）
+微博热搜-日榜（2026/12/05）
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/04 15:43:13 ~ 2026/12/04 16:43:11
+本榜单时间：2026/12/05 00:49:20 ~ 2026/12/05 00:49:20
 </p>
 </blockquote>
 <p>
@@ -21,8 +21,8 @@
 <ol>
 
 <li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E5%AE%AA%E6%B3%95%E7%82%B9%E4%BA%AE%E7%94%9F%E6%B4%BB%23%23" target="weibo">
-#宪法点亮生活#
+<a href="https://s.weibo.com/weibo?q=%23%23%E6%80%BB%E4%B9%A6%E8%AE%B0%E9%AB%98%E5%BA%A6%E9%87%8D%E8%A7%86%E5%85%A8%E9%9D%A2%E4%BE%9D%E6%B3%95%E6%B2%BB%E5%9B%BD%E5%B7%A5%E4%BD%9C%23%23" target="weibo">
+#总书记高度重视全面依法治国工作#
 </a>
 </li>
 
