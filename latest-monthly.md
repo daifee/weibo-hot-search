@@ -3,7 +3,7 @@
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/01 05:04:59 ~ 2026/12/05 09:11:59
+本榜单时间：2026/12/01 05:04:59 ~ 2026/12/05 15:02:56
 </p>
 </blockquote>
 <p>
@@ -59,6 +59,12 @@
 <li>
 <a href="https://s.weibo.com/weibo?q=%23%23%E6%80%BB%E4%B9%A6%E8%AE%B0%E9%AB%98%E5%BA%A6%E9%87%8D%E8%A7%86%E5%85%A8%E9%9D%A2%E4%BE%9D%E6%B3%95%E6%B2%BB%E5%9B%BD%E5%B7%A5%E4%BD%9C%23%23" target="weibo">
 #总书记高度重视全面依法治国工作#
+</a>
+</li>
+
+<li>
+<a href="https://s.weibo.com/weibo?q=%23%23%E8%89%AF%E6%B3%95%E5%96%84%E6%B2%BB%23%23" target="weibo">
+#良法善治#
 </a>
 </li>
 
