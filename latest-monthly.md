@@ -3,7 +3,7 @@
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/01 05:04:59 ~ 2026/12/05 17:28:38
+本榜单时间：2026/12/01 05:04:59 ~ 2026/12/06 00:20:31
 </p>
 </blockquote>
 <p>
@@ -71,6 +71,12 @@
 <li>
 <a href="https://s.weibo.com/weibo?q=%23%23%E4%BA%BA%E6%B0%91%E7%9A%84%E8%8B%B9%E6%9E%9C%E6%98%A0%E7%85%A7%E4%B8%BA%E6%B0%91%E5%88%9D%E5%BF%83%23%23" target="weibo">
 #人民的苹果映照为民初心#
+</a>
+</li>
+
+<li>
+<a href="https://s.weibo.com/weibo?q=%23%23%E4%BB%8E%E5%BC%A0%E5%B1%85%E6%AD%A3%E6%B3%95%E4%B9%8B%E5%BF%85%E8%A1%8C%E7%9C%8B%E6%80%BB%E4%B9%A6%E8%AE%B0%E7%94%A8%E5%85%B8%E8%80%83%E9%87%8F%23%23" target="weibo">
+#从张居正法之必行看总书记用典考量#
 </a>
 </li>
 
