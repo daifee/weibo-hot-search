@@ -1,9 +1,9 @@
 <h1>
-微博热搜-日榜（2026/12/06）
+微博热搜-日榜（2026/12/07）
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/06 00:20:31 ~ 2026/12/06 21:08:23
+本榜单时间：2026/12/07 01:23:11 ~ 2026/12/07 01:23:11
 </p>
 </blockquote>
 <p>
@@ -21,20 +21,8 @@
 <ol>
 
 <li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E4%BB%8E%E5%BC%A0%E5%B1%85%E6%AD%A3%E6%B3%95%E4%B9%8B%E5%BF%85%E8%A1%8C%E7%9C%8B%E6%80%BB%E4%B9%A6%E8%AE%B0%E7%94%A8%E5%85%B8%E8%80%83%E9%87%8F%23%23" target="weibo">
-#从张居正法之必行看总书记用典考量#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E8%89%AF%E6%B3%95%E5%96%84%E6%B2%BB%23%23" target="weibo">
-#良法善治#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E5%81%9A%E5%A5%BD%E6%96%B0%E9%97%BB%E6%8A%A5%E9%81%93%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%BC%BA%E8%B0%83%E6%B7%B1%E5%85%A5%E5%AE%9E%E9%99%85%23%23" target="weibo">
-#做好新闻报道习近平强调深入实际#
+<a href="https://s.weibo.com/weibo?q=%23%23%E4%BA%BA%E6%B0%91%E6%96%87%E8%89%BA%E4%B8%BA%E4%BA%BA%E6%B0%91%23%23" target="weibo">
+#人民文艺为人民#
 </a>
 </li>
 
