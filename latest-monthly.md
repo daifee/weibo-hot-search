@@ -3,7 +3,7 @@
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/01 05:04:59 ~ 2026/12/08 13:19:43
+本榜单时间：2026/12/01 05:04:59 ~ 2026/12/09 00:29:56
 </p>
 </blockquote>
 <p>
@@ -107,6 +107,12 @@
 <li>
 <a href="https://s.weibo.com/weibo?q=%23%23%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%8B%89%E5%8A%B1%E6%96%87%E8%89%BA%E5%B7%A5%E4%BD%9C%E8%80%85%E6%89%8E%E6%A0%B9%E4%BA%BA%E6%B0%91%23%23" target="weibo">
 #总书记勉励文艺工作者扎根人民#
+</a>
+</li>
+
+<li>
+<a href="https://s.weibo.com/weibo?q=%23%23%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%8C%E5%86%B0%E5%B2%9B%E6%80%BB%E7%BB%9F%E4%BA%92%E8%87%B4%E8%B4%BA%E7%94%B5%23%23" target="weibo">
+#习近平同冰岛总统互致贺电#
 </a>
 </li>
 
