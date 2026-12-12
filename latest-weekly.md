@@ -1,9 +1,9 @@
 <h1>
-微博热搜-周榜（2026/12/06）
+微博热搜-周榜（2026/12/13）
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/06 00:20:31 ~ 2026/12/12 16:22:29
+本榜单时间：2026/12/13 07:56:44 ~ 2026/12/13 07:56:44
 </p>
 </blockquote>
 <p>
@@ -21,92 +21,8 @@
 <ol>
 
 <li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E4%BB%8E%E5%BC%A0%E5%B1%85%E6%AD%A3%E6%B3%95%E4%B9%8B%E5%BF%85%E8%A1%8C%E7%9C%8B%E6%80%BB%E4%B9%A6%E8%AE%B0%E7%94%A8%E5%85%B8%E8%80%83%E9%87%8F%23%23" target="weibo">
-#从张居正法之必行看总书记用典考量#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E8%89%AF%E6%B3%95%E5%96%84%E6%B2%BB%23%23" target="weibo">
-#良法善治#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E5%81%9A%E5%A5%BD%E6%96%B0%E9%97%BB%E6%8A%A5%E9%81%93%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%BC%BA%E8%B0%83%E6%B7%B1%E5%85%A5%E5%AE%9E%E9%99%85%23%23" target="weibo">
-#做好新闻报道习近平强调深入实际#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E4%BA%BA%E6%B0%91%E6%96%87%E8%89%BA%E4%B8%BA%E4%BA%BA%E6%B0%91%23%23" target="weibo">
-#人民文艺为人民#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E9%82%A3%E5%B9%B4%E5%86%AC%E5%A4%A9%E6%80%BB%E4%B9%A6%E8%AE%B0%E9%80%81%E4%BA%86%E4%BB%96%E4%B8%80%E4%BB%B6%E6%A3%89%E5%A4%A7%E8%A1%A3%23%23" target="weibo">
-#那年冬天总书记送了他一件棉大衣#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E5%85%9A%E5%A4%96%E4%BA%BA%E5%A3%AB%E5%BA%A7%E8%B0%88%E4%BC%9A%E5%8F%AC%E5%BC%80%23%23" target="weibo">
-#党外人士座谈会召开#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%8B%89%E5%8A%B1%E6%96%87%E8%89%BA%E5%B7%A5%E4%BD%9C%E8%80%85%E6%89%8E%E6%A0%B9%E4%BA%BA%E6%B0%91%23%23" target="weibo">
-#总书记勉励文艺工作者扎根人民#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%8C%E5%86%B0%E5%B2%9B%E6%80%BB%E7%BB%9F%E4%BA%92%E8%87%B4%E8%B4%BA%E7%94%B5%23%23" target="weibo">
-#习近平同冰岛总统互致贺电#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E4%B8%8D%E6%96%AD%E5%BC%80%E5%88%9B%E6%96%87%E8%89%BA%E4%BA%8B%E4%B8%9A%E7%B9%81%E8%8D%A3%E5%8F%91%E5%B1%95%E6%96%B0%E5%B1%80%E9%9D%A2%23%23" target="weibo">
-#不断开创文艺事业繁荣发展新局面#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E4%B8%AD%E6%B3%A2%E5%8F%8B%E8%B0%8A%E6%BA%90%E8%BF%9C%E6%B5%81%E9%95%BF%23%23" target="weibo">
-#中波友谊源远流长#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E6%80%BB%E4%B9%A6%E8%AE%B0%E8%BF%99%E6%A0%B7%E5%8B%89%E5%8A%B1%E6%96%87%E8%89%BA%E5%B7%A5%E4%BD%9C%E8%80%85%23%23" target="weibo">
-#总书记这样勉励文艺工作者#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%85%B3%E5%BF%83%E7%9A%84%E5%85%AD%E5%BC%A0%E7%BD%91%E5%A6%82%E4%BD%95%E8%BF%9E%E6%8E%A5%E7%BE%8E%E5%A5%BD%E7%94%9F%E6%B4%BB%23%23" target="weibo">
-#总书记关心的六张网如何连接美好生活#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E4%B8%BE%E8%A1%8C%23%23" target="weibo">
-#中央经济工作会议举行#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E4%B8%80%E5%9B%BE%E9%80%9F%E8%A7%88%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%23%23" target="weibo">
-#一图速览中央经济工作会议#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E5%85%B3%E4%BA%8EG20%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%9B%BE%E6%8F%90%E5%88%B0%E6%A1%A5%E5%92%8C%E6%BD%AE%23%23" target="weibo">
-#关于G20习近平曾提到桥和潮#
+<a href="https://s.weibo.com/weibo?q=%23%23%E5%A4%A7%E5%AE%B6%E9%83%BD%E5%A5%BD%E4%B8%96%E7%95%8C%E6%89%8D%E8%83%BD%E6%9B%B4%E7%BE%8E%E5%A5%BD%23%23" target="weibo">
+#大家都好世界才能更美好#
 </a>
 </li>
 

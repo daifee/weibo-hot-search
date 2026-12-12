@@ -3,7 +3,7 @@
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/01 05:04:59 ~ 2026/12/12 16:22:29
+本榜单时间：2026/12/01 05:04:59 ~ 2026/12/13 07:56:44
 </p>
 </blockquote>
 <p>
@@ -155,6 +155,12 @@
 <li>
 <a href="https://s.weibo.com/weibo?q=%23%23%E5%85%B3%E4%BA%8EG20%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%9B%BE%E6%8F%90%E5%88%B0%E6%A1%A5%E5%92%8C%E6%BD%AE%23%23" target="weibo">
 #关于G20习近平曾提到桥和潮#
+</a>
+</li>
+
+<li>
+<a href="https://s.weibo.com/weibo?q=%23%23%E5%A4%A7%E5%AE%B6%E9%83%BD%E5%A5%BD%E4%B8%96%E7%95%8C%E6%89%8D%E8%83%BD%E6%9B%B4%E7%BE%8E%E5%A5%BD%23%23" target="weibo">
+#大家都好世界才能更美好#
 </a>
 </li>
 
