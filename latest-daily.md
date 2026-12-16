@@ -1,9 +1,9 @@
 <h1>
-微博热搜-日榜（2026/12/16）
+微博热搜-日榜（2026/12/17）
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/16 00:37:48 ~ 2026/12/16 16:10:26
+本榜单时间：2026/12/17 02:50:56 ~ 2026/12/17 02:50:56
 </p>
 </blockquote>
 <p>
@@ -21,14 +21,8 @@
 <ol>
 
 <li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%BC%9A%E8%A7%81%E8%8B%B1%E5%9B%BD%E9%A6%96%E7%9B%B8%23%23" target="weibo">
-#习近平会见英国首相#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E8%BF%88%E9%98%BF%E5%AF%86%E4%BC%9A%E6%99%A4%23%23" target="weibo">
-#中美元首迈阿密会晤#
+<a href="https://s.weibo.com/weibo?q=%23%23%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%9C%86%E6%BB%A1%E7%BB%93%E6%9D%9F%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A%23%23" target="weibo">
+#习近平圆满结束出席G20峰会#
 </a>
 </li>
 
