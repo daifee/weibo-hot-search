@@ -3,7 +3,7 @@
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/13 07:56:44 ~ 2026/12/19 14:48:39
+本榜单时间：2026/12/13 07:56:44 ~ 2026/12/19 15:41:45
 </p>
 </blockquote>
 <p>
@@ -101,6 +101,12 @@
 <li>
 <a href="https://s.weibo.com/weibo?q=%23%23%E4%B9%A0%E4%B8%BB%E5%B8%AD%E8%B5%B4%E7%BE%8E%E5%9B%BD%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A%E7%BA%AA%E5%AE%9E%23%23" target="weibo">
 #习主席赴美国出席G20峰会纪实#
+</a>
+</li>
+
+<li>
+<a href="https://s.weibo.com/weibo?q=%23%23%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%98%B1%E6%89%98%E5%A7%8B%E7%BB%88%E7%BB%B7%E7%B4%A7%E7%B2%AE%E9%A3%9F%E5%AE%89%E5%85%A8%E8%BF%99%E6%A0%B9%E5%BC%A6%23%23" target="weibo">
+#总书记嘱托始终绷紧粮食安全这根弦#
 </a>
 </li>
 
