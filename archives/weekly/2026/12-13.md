@@ -3,7 +3,7 @@
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/13 07:56:44 ~ 2026/12/19 09:31:49
+本榜单时间：2026/12/13 07:56:44 ~ 2026/12/19 14:48:39
 </p>
 </blockquote>
 <p>
@@ -95,6 +95,12 @@
 <li>
 <a href="https://s.weibo.com/weibo?q=%23%23%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%BF%83%E7%B3%BB%E4%B9%A1%E6%9D%91%E5%85%A8%E9%9D%A2%E6%8C%AF%E5%85%B4%23%23" target="weibo">
 #习近平总书记心系乡村全面振兴#
+</a>
+</li>
+
+<li>
+<a href="https://s.weibo.com/weibo?q=%23%23%E4%B9%A0%E4%B8%BB%E5%B8%AD%E8%B5%B4%E7%BE%8E%E5%9B%BD%E5%87%BA%E5%B8%ADG20%E5%B3%B0%E4%BC%9A%E7%BA%AA%E5%AE%9E%23%23" target="weibo">
+#习主席赴美国出席G20峰会纪实#
 </a>
 </li>
 
