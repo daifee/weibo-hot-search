@@ -3,7 +3,7 @@
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/01 05:04:59 ~ 2026/12/20 20:01:17
+本榜单时间：2026/12/01 05:04:59 ~ 2026/12/20 21:40:49
 </p>
 </blockquote>
 <p>
@@ -263,6 +263,12 @@
 <li>
 <a href="https://s.weibo.com/weibo?q=%23%23%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%BF%83%E7%B3%BB%E6%BE%B3%E9%97%A8%E5%90%8C%E8%83%9E%E7%A6%8F%E7%A5%89%23%23" target="weibo">
 #习近平心系澳门同胞福祉#
+</a>
+</li>
+
+<li>
+<a href="https://s.weibo.com/weibo?q=%23%23%E4%B8%80%E4%B8%AA%E8%B4%9F%E8%B4%A3%E4%BB%BB%E5%A4%A7%E5%9B%BD%E8%87%AA%E4%BF%A1%E7%AB%99%E5%9C%A8%E4%B8%96%E7%95%8C%E8%88%9E%E5%8F%B0%E4%B8%AD%E5%A4%AE%23%23" target="weibo">
+#一个负责任大国自信站在世界舞台中央#
 </a>
 </li>
 
