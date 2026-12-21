@@ -3,7 +3,7 @@
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/20 01:49:40 ~ 2026/12/21 17:23:41
+本榜单时间：2026/12/20 01:49:40 ~ 2026/12/22 01:47:49
 </p>
 </blockquote>
 <p>
@@ -53,6 +53,12 @@
 <li>
 <a href="https://s.weibo.com/weibo?q=%23%23%E6%B1%87%E8%81%9A%E5%90%88%E5%8A%9B%E8%BF%88%E5%90%91%E6%96%B0%E7%A8%8B%23%23" target="weibo">
 #汇聚合力迈向新程#
+</a>
+</li>
+
+<li>
+<a href="https://s.weibo.com/weibo?q=%23%23%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%AC%E5%8F%96%E6%9D%8E%E5%AE%B6%E8%B6%85%E8%BF%B0%E8%81%8C%E6%8A%A5%E5%91%8A%23%23" target="weibo">
+#习近平听取李家超述职报告#
 </a>
 </li>
 

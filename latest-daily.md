@@ -1,9 +1,9 @@
 <h1>
-微博热搜-日榜（2026/12/21）
+微博热搜-日榜（2026/12/22）
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/21 01:13:18 ~ 2026/12/21 17:23:41
+本榜单时间：2026/12/22 01:47:49 ~ 2026/12/22 01:47:49
 </p>
 </blockquote>
 <p>
@@ -21,26 +21,8 @@
 <ol>
 
 <li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E4%B8%80%E4%B8%AA%E8%B4%9F%E8%B4%A3%E4%BB%BB%E5%A4%A7%E5%9B%BD%E8%87%AA%E4%BF%A1%E7%AB%99%E5%9C%A8%E4%B8%96%E7%95%8C%E8%88%9E%E5%8F%B0%E4%B8%AD%E5%A4%AE%23%23" target="weibo">
-#一个负责任大国自信站在世界舞台中央#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%86%8D%E6%AC%A1%E5%90%8C%E8%BF%99%E4%BA%9B%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%8F%A1%E6%89%8B%E4%BA%A4%E6%B5%81%23%23" target="weibo">
-#习近平再次同这些领导人握手交流#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E5%8B%87%E7%AB%8B%E6%BD%AE%E5%A4%B4%E5%85%B1%E6%89%AC%E5%B8%86%23%23" target="weibo">
-#勇立潮头共扬帆#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E6%B1%87%E8%81%9A%E5%90%88%E5%8A%9B%E8%BF%88%E5%90%91%E6%96%B0%E7%A8%8B%23%23" target="weibo">
-#汇聚合力迈向新程#
+<a href="https://s.weibo.com/weibo?q=%23%23%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%AC%E5%8F%96%E6%9D%8E%E5%AE%B6%E8%B6%85%E8%BF%B0%E8%81%8C%E6%8A%A5%E5%91%8A%23%23" target="weibo">
+#习近平听取李家超述职报告#
 </a>
 </li>
 
