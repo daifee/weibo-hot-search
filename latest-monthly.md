@@ -3,7 +3,7 @@
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/01 05:04:59 ~ 2026/12/24 19:51:18
+本榜单时间：2026/12/01 05:04:59 ~ 2026/12/25 02:34:53
 </p>
 </blockquote>
 <p>
@@ -323,6 +323,12 @@
 <li>
 <a href="https://s.weibo.com/weibo?q=%23%23%E6%9E%9D%E5%8F%B6%E5%85%B3%E6%83%85%23%23" target="weibo">
 #枝叶关情#
+</a>
+</li>
+
+<li>
+<a href="https://s.weibo.com/weibo?q=%23%23%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%BF%83%E7%B3%BB%E7%A7%91%E6%8A%80%E8%87%AA%E7%AB%8B%E8%87%AA%E5%BC%BA%23%23" target="weibo">
+#总书记心系科技自立自强#
 </a>
 </li>
 

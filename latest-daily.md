@@ -1,9 +1,9 @@
 <h1>
-微博热搜-日榜（2026/12/24）
+微博热搜-日榜（2026/12/25）
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/24 01:11:00 ~ 2026/12/24 19:51:18
+本榜单时间：2026/12/25 02:34:53 ~ 2026/12/25 02:34:53
 </p>
 </blockquote>
 <p>
@@ -21,14 +21,8 @@
 <ol>
 
 <li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E5%90%91%E5%B9%BF%E5%A4%A7%E8%80%81%E5%B9%B2%E9%83%A8%E5%92%8C%E8%80%81%E5%B9%B2%E9%83%A8%E5%B7%A5%E4%BD%9C%E8%80%85%E8%87%B4%E4%BB%A5%E9%97%AE%E5%80%99%23%23" target="weibo">
-#向广大老干部和老干部工作者致以问候#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E6%9E%9D%E5%8F%B6%E5%85%B3%E6%83%85%23%23" target="weibo">
-#枝叶关情#
+<a href="https://s.weibo.com/weibo?q=%23%23%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%BF%83%E7%B3%BB%E7%A7%91%E6%8A%80%E8%87%AA%E7%AB%8B%E8%87%AA%E5%BC%BA%23%23" target="weibo">
+#总书记心系科技自立自强#
 </a>
 </li>
 
