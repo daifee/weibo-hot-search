@@ -1,9 +1,9 @@
 <h1>
-微博热搜-日榜（2026/12/27）
+微博热搜-日榜（2026/12/28）
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/27 02:01:17 ~ 2026/12/27 21:49:48
+本榜单时间：2026/12/28 00:01:24 ~ 2026/12/28 00:01:24
 </p>
 </blockquote>
 <p>
@@ -19,24 +19,6 @@
 正能量
 </h2>
 <ol>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E7%99%BE%E5%B9%B4%E5%8F%98%E5%B1%80%E4%B8%8B%E7%9A%84%E4%B8%89%E9%81%93%E5%BF%85%E7%AD%94%E9%A2%98%23%23" target="weibo">
-#百年变局下的三道必答题#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E4%B9%A0%E4%B8%BB%E5%B8%AD2026%E5%A4%96%E4%BA%A4%E8%B6%B3%E8%BF%B9%23%23" target="weibo">
-#习主席2026外交足迹#
-</a>
-</li>
-
-<li>
-<a href="https://s.weibo.com/weibo?q=%23%23%E5%85%B1%E4%BA%A7%E5%85%9A%E5%B0%B1%E6%98%AF%E4%B8%BA%E8%80%81%E7%99%BE%E5%A7%93%E6%9C%8D%E5%8A%A1%E7%9A%84%23%23" target="weibo">
-#共产党就是为老百姓服务的#
-</a>
-</li>
 
 <li>
 <a href="https://s.weibo.com/weibo?q=%23%23%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%BC%BA%E8%B0%83%E7%97%85%E6%A0%91%E8%AF%A5%E6%8B%94%E5%B0%B1%E6%8B%94%E8%AF%A5%E4%BC%90%E5%B0%B1%E4%BC%90%23%23" target="weibo">
