@@ -3,7 +3,7 @@
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/27 02:01:17 ~ 2026/12/27 14:16:24
+本榜单时间：2026/12/27 02:01:17 ~ 2026/12/27 16:34:11
 </p>
 </blockquote>
 <p>
@@ -29,6 +29,12 @@
 <li>
 <a href="https://s.weibo.com/weibo?q=%23%23%E4%B9%A0%E4%B8%BB%E5%B8%AD2026%E5%A4%96%E4%BA%A4%E8%B6%B3%E8%BF%B9%23%23" target="weibo">
 #习主席2026外交足迹#
+</a>
+</li>
+
+<li>
+<a href="https://s.weibo.com/weibo?q=%23%23%E5%85%B1%E4%BA%A7%E5%85%9A%E5%B0%B1%E6%98%AF%E4%B8%BA%E8%80%81%E7%99%BE%E5%A7%93%E6%9C%8D%E5%8A%A1%E7%9A%84%23%23" target="weibo">
+#共产党就是为老百姓服务的#
 </a>
 </li>
 
