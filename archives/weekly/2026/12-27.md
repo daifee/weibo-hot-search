@@ -3,7 +3,7 @@
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/27 02:01:17 ~ 2026/12/28 20:04:45
+本榜单时间：2026/12/27 02:01:17 ~ 2026/12/29 02:51:35
 </p>
 </blockquote>
 <p>
@@ -53,6 +53,12 @@
 <li>
 <a href="https://s.weibo.com/weibo?q=%23%23%E5%A4%A7%E5%9B%BD%E5%A4%96%E4%BA%A42026%23%23" target="weibo">
 #大国外交2026#
+</a>
+</li>
+
+<li>
+<a href="https://s.weibo.com/weibo?q=%23%232026%E5%B9%B4%E6%9C%89%E4%B8%AA%E7%83%AD%E8%AF%8D%E5%8F%AB%E5%90%91%E4%B8%9C%E7%9C%8B%23%23" target="weibo">
+#2026年有个热词叫向东看#
 </a>
 </li>
 
