@@ -3,7 +3,7 @@
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/27 02:01:17 ~ 2026/12/29 12:50:36
+本榜单时间：2026/12/27 02:01:17 ~ 2026/12/29 18:42:58
 </p>
 </blockquote>
 <p>
@@ -65,6 +65,12 @@
 <li>
 <a href="https://s.weibo.com/weibo?q=%23%23%E5%A4%A7%E5%9B%BD%E9%A2%86%E8%A2%96%E6%B7%B1%E5%8E%9A%E7%9A%84%E4%BA%BA%E6%B0%91%E6%83%85%E6%80%80%23%23" target="weibo">
 #大国领袖深厚的人民情怀#
+</a>
+</li>
+
+<li>
+<a href="https://s.weibo.com/weibo?q=%23%23%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%BC%BA%E8%B0%83%E9%98%B2%E6%AD%A2%E6%96%B0%E5%AE%98%E4%B8%8D%E7%90%86%E6%97%A7%E8%B4%A6%23%23" target="weibo">
+#总书记强调防止新官不理旧账#
 </a>
 </li>
 
