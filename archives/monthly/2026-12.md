@@ -3,7 +3,7 @@
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/01 05:04:59 ~ 2026/12/30 10:04:06
+本榜单时间：2026/12/01 05:04:59 ~ 2026/12/30 15:48:36
 </p>
 </blockquote>
 <p>
@@ -401,6 +401,12 @@
 <li>
 <a href="https://s.weibo.com/weibo?q=%23%23%E8%87%AA%E4%BF%A1%E7%AB%99%E5%9C%A8%E4%B8%96%E7%95%8C%E8%88%9E%E5%8F%B0%E4%B8%AD%E5%A4%AE%23%23" target="weibo">
 #自信站在世界舞台中央#
+</a>
+</li>
+
+<li>
+<a href="https://s.weibo.com/weibo?q=%23%23%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%B0%86%E5%8F%91%E8%A1%A8%E4%BA%8C%E3%80%87%E4%BA%8C%E4%B8%83%E5%B9%B4%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%23%23" target="weibo">
+#习近平将发表二〇二七年新年贺词#
 </a>
 </li>
 
