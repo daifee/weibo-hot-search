@@ -3,7 +3,7 @@
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/01 05:04:59 ~ 2026/12/30 17:43:47
+本榜单时间：2026/12/01 05:04:59 ~ 2026/12/30 23:58:25
 </p>
 </blockquote>
 <p>
@@ -413,6 +413,12 @@
 <li>
 <a href="https://s.weibo.com/weibo?q=%23%23%E6%94%B6%E5%88%B0%E6%80%BB%E4%B9%A6%E8%AE%B0%E4%B9%A6%E4%BF%A1%E4%B9%8B%E5%90%8E%E7%9A%84%E6%97%A5%E5%AD%90%23%23" target="weibo">
 #收到总书记书信之后的日子#
+</a>
+</li>
+
+<li>
+<a href="https://s.weibo.com/weibo?q=%23%23%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD2026%E5%A4%96%E4%BA%A4%E5%8D%B0%E8%AE%B0%23%23" target="weibo">
+#习近平主席2026外交印记#
 </a>
 </li>
 
