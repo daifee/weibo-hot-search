@@ -3,7 +3,7 @@
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/01 05:04:59 ~ 2026/12/31 18:30:31
+本榜单时间：2026/12/01 05:04:59 ~ 2026/12/31 23:36:25
 </p>
 </blockquote>
 <p>
@@ -431,6 +431,12 @@
 <li>
 <a href="https://s.weibo.com/weibo?q=%23%23%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%92%8C%E6%99%AE%E4%BA%AC%E4%BA%92%E8%87%B4%E6%96%B0%E5%B9%B4%E8%B4%BA%E7%94%B5%23%23" target="weibo">
 #习近平和普京互致新年贺电#
+</a>
+</li>
+
+<li>
+<a href="https://s.weibo.com/weibo?q=%23%232027%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E5%85%A8%E6%96%87%23%23" target="weibo">
+#2027新年贺词全文#
 </a>
 </li>
 
