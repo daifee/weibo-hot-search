@@ -3,7 +3,7 @@
 </h1>
 <blockquote>
 <p>
-本榜单时间：2026/12/27 02:01:17 ~ 2026/12/31 07:55:56
+本榜单时间：2026/12/27 02:01:17 ~ 2026/12/31 10:23:41
 </p>
 </blockquote>
 <p>
@@ -95,6 +95,12 @@
 <li>
 <a href="https://s.weibo.com/weibo?q=%23%23%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%BB%E5%B8%AD2026%E5%A4%96%E4%BA%A4%E5%8D%B0%E8%AE%B0%23%23" target="weibo">
 #习近平主席2026外交印记#
+</a>
+</li>
+
+<li>
+<a href="https://s.weibo.com/weibo?q=%23%23%E6%96%B0%E5%B9%B4%E8%B4%BA%E8%AF%8D%E9%87%8C%E7%9A%84%E4%B8%AD%E5%9B%BD%23%23" target="weibo">
+#新年贺词里的中国#
 </a>
 </li>
 
