@@ -3,7 +3,7 @@
 </h1>
 <blockquote>
 <p>
-本榜单时间：2027/01/01 02:35:25 ~ 2027/01/01 19:39:17
+本榜单时间：2027/01/01 02:35:25 ~ 2027/01/02 00:36:30
 </p>
 </blockquote>
 <p>
@@ -35,6 +35,12 @@
 <li>
 <a href="https://s.weibo.com/weibo?q=%23%23%E6%97%B6%E9%9A%9411%E5%B9%B4%E4%B9%A0%E4%B8%BB%E5%B8%AD%E5%86%8D%E6%8F%90%E4%BA%BA%E5%AD%97%E4%B9%8B%E5%96%BB%23%23" target="weibo">
 #时隔11年习主席再提人字之喻#
+</a>
+</li>
+
+<li>
+<a href="https://s.weibo.com/weibo?q=%23%23%E8%B7%9F%E7%9D%80%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%A5%94%E8%B5%B42027%23%23" target="weibo">
+#跟着习近平总书记奔赴2027#
 </a>
 </li>
 
